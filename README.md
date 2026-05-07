@@ -1,4 +1,4 @@
-# 🎸 PHX Intelligence
+# 🎸Agente de vendas 
 
 Sistema de análise de dados 100% local. Pergunte em português, receba respostas em SQL.
 
